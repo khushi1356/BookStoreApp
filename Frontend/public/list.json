@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "title": "Think and Grow Rich",
+    "author": "Napoleon Hill",
+    "price": 0,
+    "category": "Free",
+    "image": "/bookpic.jpg",
+    "description": "A timeless classic on achieving success through mindset, persistence, and desire. Teaches how thoughts can shape wealth and destiny."
+  },
+  {
+    "id": "2",
+    "title": "The Power of Positive Thinking",
+    "author": "Norman Vincent Peale",
+    "price": 0,
+    "category": "Free",
+    "image": "/bookpic.jpg",
+    "description": "A guide to developing a positive mindset that transforms life. Encourages faith, confidence, and inner peace."
+  },
+  {
+    "id": "3",
+    "title": "Leaders Eat Last",
+    "author": "Simon Sinek",
+    "price": 250,
+    "category": "Leadership",
+    "image": "/bookpic.jpg",
+    "description": "Explores how great leaders build trust and create safe environments. Focuses on empathy and serving the team first."
+  },
+  {
+    "id": "4",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "price": 0,
+    "category": "Free",
+    "image": "/bookpic.jpg",
+    "description": "A practical guide to focused success in a distracted world. Shows how deep concentration leads to extraordinary results."
+  },
+  {
+    "id": "5",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "price": 0,
+    "category": "Free",
+    "image": "/bookpic.jpg",
+    "description": "Reveals how small habits compound into big changes. A science-backed system to build good habits and break bad ones."
+  },
+  {
+    "id": "6",
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert Kiyosaki",
+    "price": 300,
+    "category": "Finance",
+    "image": "/bookpic.jpg",
+    "description": "A personal finance classic contrasting two mindsets about money. Teaches financial independence through assets and smart investing."
+  },
+  {
+    "id": "7",
+    "title": "Zero to One",
+    "author": "Peter Thiel",
+    "price": 0,
+    "category": "Free",
+    "image": "/bookpic.jpg",
+    "description": "Encourages innovation by creating unique ideas instead of copying. A must-read for entrepreneurs and startup founders."
+  },
+  {
+    "id": "8",
+    "title": "Mindset: The New Psychology of Success",
+    "author": "Carol S. Dweck",
+    "price": 0,
+    "category": "Free",
+    "image": "/bookpic.jpg",
+    "description": "Explains the power of growth mindset versus fixed mindset. Shows how belief shapes achievement and success in life."
+  },
+  {
+    "id": "9",
+    "title": "Meditations",
+    "author": "Marcus Aurelius",
+    "price": 200,
+    "category": "Philosophy",
+    "image": "/bookpic.jpg",
+    "description": "A collection of Stoic wisdom from the Roman Emperor. Offers timeless lessons on self-discipline, resilience, and inner peace."
+  },
+  {
+    "id": "10",
+    "title": "The Seven Spiritual Laws of Success",
+    "author": "Deepak Chopra",
+    "price": 0,
+    "category": "Free",
+    "image": "/bookpic.jpg",
+    "description": "Blends spirituality with practical success principles. Guides readers to achieve fulfillment and abundance effortlessly."
+  }
+]

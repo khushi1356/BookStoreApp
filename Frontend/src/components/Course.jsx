@@ -1,9 +1,27 @@
-import React from 'react'
+import React ,{useState , useEffect} from 'react'
 import Cards from './Cards'
 import list from '../../public/list.json'
 import { Link } from 'react-router-dom' 
+import axios from 'axios'
+
 
 function Course() {
+  const [books, setBooks] =useState([])
+  useEffect(() => {
+    const getBook = async () => {
+      try {
+        const res= await axios.get('http://localhost:4001/books').then((res)=>{
+         console.log(res.data) 
+        setBooks(res.data)
+      })
+                     
+      }catch (error) {
+        console.log("Error fetching books:", error);  }
+    }
+     getBook();
+  }, [])
+
+
   return (
    <>
      <div className='min-h-screen container mx-auto md:px-20 px-4'>
@@ -26,7 +44,7 @@ function Course() {
 
        <div className='mt-12 grid grid-cols-1 md:grid-cols-4 gap-6 md:gap-8'>
           {   
-          list.map((item)=>(
+          books.map((item)=>(
             <Cards key={item.id} item={item}/>
           ))
             

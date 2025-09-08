@@ -1,14 +1,30 @@
-import React from 'react'
-import list from '../../public/list.json'
+import React,{useEffect,useState} from 'react'
 
+import axios from 'axios';
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import Slider from "react-slick";
 import Cards from "./Cards";
 
 function Freebook() {
+ const [books, setBooks] =useState([])
+  useEffect(() => {
+    const getBook = async () => {
+      try {
+        const res= await axios.get('http://localhost:4001/books').then((res)=>{
+         console.log(res.data) 
+        setBooks(res.data.filter((data)=>{return data.category==="Free"}))
+      })
+                     
+      }catch (error) {
+        console.log("Error fetching books:", error);  }
+    }
+     getBook();
+  }, [])
 
-const filterData= list.filter((data)=>{return data.category==="Free"});
+
+
+
 
 
   var settings = {
@@ -60,7 +76,7 @@ Pick one today and let your journey of knowledge begin.</p>
 
    <div>
      <Slider {...settings}>
-       {filterData.map((item)=>(
+       {books.map((item)=>(
        <Cards item={item} key={item.id}/>
        ))}
       </Slider>

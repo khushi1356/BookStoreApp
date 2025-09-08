@@ -1,6 +1,8 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import { useForm } from "react-hook-form"
+import axios from 'axios'
+import toast from 'react-hot-toast';
 
 function Login() {
   const {
@@ -9,8 +11,35 @@ function Login() {
     formState: { errors },
   } = useForm()
 
-  const onSubmit = (data) => console.log(data)
-
+  const onSubmit = async(data) => {
+    const userInfo ={
+         email:data.email,
+         password:data.password
+      }
+    await  axios.post("http://localhost:4001/user/login", userInfo)
+      .then((res)=>{
+         console.log(res.data)
+         if(res.data){
+         toast.success('Logged in successfully!');
+            document.getElementById("my_modal_2").close();
+         setTimeout(() => {
+         
+            window.location.reload();
+             localStorage.setItem("user", JSON.stringify(res.data.user))
+         }, 1000);
+        
+          
+         }
+        
+    }).catch((err)=>{
+         console.error("Error during login:", err);
+        setTimeout(() => {
+          
+        }, 1000);
+    })
+   
+  }
+       
   return (
     <div>
       <dialog id="my_modal_2" className="modal">
@@ -45,7 +74,7 @@ function Login() {
             <div className="mt-4 space-y-2">
               <span>Password</span> <br />
               <input
-                type="text"
+                type="password"
                 placeholder="Enter password"
                 className="w-80 px-3 py-1 border rounded-md outline-none"
                 {...register("password", { required: true })}
@@ -57,7 +86,7 @@ function Login() {
 
             {/* Button and Signup link */}
             <div className="flex justify-around mt-4">
-              <button className="bg-pink-500 text-white rounded-md px-3 py-1 hover:bg-pink-700 duration-150">
+              <button type="submit" className="bg-pink-500 text-white rounded-md px-3 py-1 hover:bg-pink-700 duration-150">
                 Login
               </button>
               <p>

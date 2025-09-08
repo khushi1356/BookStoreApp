@@ -11,7 +11,7 @@ const PORT = process.env.PORT || 4000
 const MongoDB_URI=process.env.MongoDB_URI
 app.use(express.json())
 
-app.use(cors()) 
+app.use(cors()) ;
 
 
 // connect to mongodb
